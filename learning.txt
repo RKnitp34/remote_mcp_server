@@ -1,0 +1,5 @@
+uv run fastmcp version     
+uv run fastmcp dev inspector main.py:mcp
+uv run fastmcp run main.py:mcp
+uv run fastmcp run main.py:mcp
+fastmcp run main.py --transport http --host 0.0.0.0 
